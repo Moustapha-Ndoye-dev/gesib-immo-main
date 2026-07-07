@@ -1,0 +1,7 @@
+project_id = "btphvtndzckznlcokcnc"
+
+[functions.create-admin-user]
+verify_jwt = true
+
+[functions.delete-admin-user]
+verify_jwt = true
